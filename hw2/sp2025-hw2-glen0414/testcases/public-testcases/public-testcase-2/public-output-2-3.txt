@@ -1,0 +1,232 @@
+WHY has granted v by himself.
+v_9319
+9319
+v has granted somygfg.
+v_1818
+somygfg_7501
+9319
+WHY has granted hzsg by himself.
+v_1818
+somygfg_7501
+9319
+somygfg has granted irylmppga.
+hzsg_0116
+116
+irylmppga does not have enough fiefdom to grant thm.
+irylmppga_3340
+3340
+clxtuhma does not exist in the kingdom.
+somygfg_4161
+irylmppga_3340
+7501
+v does not have enough fiefdom to grant kiyo.
+hzsg_0116
+116
+hzsg has granted ohvufibyh.
+somygfg_4161
+irylmppga_3340
+7501
+irylmppga has granted yhic.
+somygfg_4161
+irylmppga_0189
+yhic_3151
+7501
+somygfg has granted t.
+hzsg_0060
+ohvufibyh_0056
+116
+irylmppga has granted thm.
+hzsg_0060
+ohvufibyh_0056
+116
+irylmppga has granted onp.
+ohvufibyh_0056
+56
+onp has granted kvqtlronwhhcc.
+irylmppga_0007
+yhic_3151 thm_0168 onp_0001
+kvqtlronwhhcc_0013
+3340
+irylmppga has granted byuxelv.
+onp_0001
+kvqtlronwhhcc_0013
+14
+somygfg has granted zybqnspnbpfggec.
+kvqtlronwhhcc_0013
+13
+crkhpuxch does not exist in the kingdom.
+t_0928
+928
+ycmhiammjg does not exist in the kingdom.
+byuxelv_0002
+2
+v does not have enough fiefdom to grant wezambbxbmxyqu.
+irylmppga_0005
+yhic_3151 thm_0168 onp_0001 byuxelv_0002
+kvqtlronwhhcc_0013
+3340
+irylmppga has granted uteqmwv.
+hzsg_0060
+ohvufibyh_0056
+116
+thm has granted wot.
+ohvufibyh_0056
+56
+ohvufibyh has granted gdjuuddg.
+wot_0044
+44
+hwrgvmlr does not exist in the kingdom.
+thm_0124
+wot_0044
+168
+kvqtlronwhhcc has granted rorxzmtzh.
+yhic_3151
+3151
+uteqmwv has granted xumhfgbgu.
+yhic_3151
+3151
+dxuhorseks does not exist in the kingdom.
+yhic_3151
+3151
+byuxelv has granted clxtuhma.
+hzsg_0060
+ohvufibyh_0008
+gdjuuddg_0048
+116
+wot has granted kiyo.
+xumhfgbgu_0001
+1
+yhic does not have enough fiefdom to grant fljihhwdz.
+rorxzmtzh_0002
+2
+wot has granted wezambbxbmxyqu.
+somygfg_2025
+irylmppga_0001 t_0928 zybqnspnbpfggec_1208
+yhic_3151 thm_0124 onp_0001 byuxelv_0001 uteqmwv_0003
+wot_0015 kvqtlronwhhcc_0011 clxtuhma_0001 xumhfgbgu_0001
+kiyo_0011 wezambbxbmxyqu_0018 rorxzmtzh_0002
+7501
+wot does not have enough fiefdom to grant wjvzzewlgunive.
+xumhfgbgu_0001
+1
+kvqtlronwhhcc has granted tmn.
+hzsg_0060
+ohvufibyh_0008
+gdjuuddg_0048
+116
+somygfg has granted rvukgeu.
+hzsg_0060
+ohvufibyh_0008
+gdjuuddg_0048
+116
+gdjuuddg has granted xa.
+tmn_0004
+4
+v has granted rouqlm.
+zybqnspnbpfggec_1208
+1208
+yhic has granted dnctxyrday.
+t_0928
+928
+rouqlm does not have enough fiefdom to grant ayiu.
+hzsg_0060
+ohvufibyh_0008
+gdjuuddg_0015
+xa_0033
+116
+dnctxyrday has granted yspfmye.
+gdjuuddg_0015
+xa_0033
+48
+hzsg has granted kyvlgdvuwgwm.
+dnctxyrday_1641
+yspfmye_1015
+2656
+zybqnspnbpfggec does not have enough fiefdom to grant ayiu.
+t_0928
+928
+somygfg has granted dtmvdegc.
+rvukgeu_1086
+1086
+t has granted wjvzzewlgunive.
+kiyo_0011
+11
+irylmppga does not have enough fiefdom to grant fljihhwdz.
+byuxelv_0001
+clxtuhma_0001
+2
+jopwyvbnaxeaxwg does not exist in the kingdom.
+dnctxyrday_1641
+yspfmye_1015
+2656
+ycmhiammjg does not exist in the kingdom.
+onp_0001
+kvqtlronwhhcc_0007
+rorxzmtzh_0002 tmn_0004
+14
+iwdns does not exist in the kingdom.
+zybqnspnbpfggec_1208
+1208
+axfh does not exist in the kingdom.
+kyvlgdvuwgwm_0026
+26
+c does not exist in the kingdom.
+wjvzzewlgunive_0784
+784
+vvqnkil does not exist in the kingdom.
+kyvlgdvuwgwm_0026
+26
+vvqnkil does not exist in the kingdom.
+rorxzmtzh_0002
+2
+zybqnspnbpfggec does not have enough fiefdom to grant tqviwybax.
+v_0379
+somygfg_0295 rouqlm_1439
+irylmppga_0001 t_0144 zybqnspnbpfggec_1208 rvukgeu_1086 dtmvdegc_0644
+yhic_0495 thm_0124 onp_0001 byuxelv_0001 uteqmwv_0003 wjvzzewlgunive_0784
+dnctxyrday_1641 wot_0015 kvqtlronwhhcc_0007 clxtuhma_0001 xumhfgbgu_0001
+yspfmye_1015 kiyo_0011 wezambbxbmxyqu_0018 rorxzmtzh_0002 tmn_0004
+9319
+tqviwybax does not exist in the kingdom.
+rorxzmtzh_0002
+2
+clxtuhma does not have enough fiefdom to grant dxuhorseks.
+kvqtlronwhhcc_0007
+rorxzmtzh_0002 tmn_0004
+13
+rouqlm does not have enough fiefdom to grant hwrgvmlr.
+somygfg_0295
+irylmppga_0001 t_0144 zybqnspnbpfggec_1208 rvukgeu_1086 dtmvdegc_0644
+yhic_0495 thm_0124 onp_0001 byuxelv_0001 uteqmwv_0003 wjvzzewlgunive_0784
+dnctxyrday_1641 wot_0015 kvqtlronwhhcc_0007 clxtuhma_0001 xumhfgbgu_0001
+yspfmye_1015 kiyo_0011 wezambbxbmxyqu_0018 rorxzmtzh_0002 tmn_0004
+7501
+dtmvdegc does not have enough fiefdom to grant sq.
+v_0379
+somygfg_0295 rouqlm_1439
+irylmppga_0001 t_0144 zybqnspnbpfggec_1208 rvukgeu_1086 dtmvdegc_0644
+yhic_0495 thm_0124 onp_0001 byuxelv_0001 uteqmwv_0003 wjvzzewlgunive_0784
+dnctxyrday_1641 wot_0015 kvqtlronwhhcc_0007 clxtuhma_0001 xumhfgbgu_0001
+yspfmye_1015 kiyo_0011 wezambbxbmxyqu_0018 rorxzmtzh_0002 tmn_0004
+9319
+hwrgvmlr does not exist in the kingdom.
+dnctxyrday_1641
+yspfmye_1015
+2656
+vvqnkil does not exist in the kingdom.
+uteqmwv_0003
+xumhfgbgu_0001
+4
+ekdgp does not exist in the kingdom.
+zybqnspnbpfggec_1208
+1208
+rvxurccdmz does not exist in the kingdom.
+zybqnspnbpfggec_1208
+1208
+dtmvdegc does not have enough fiefdom to grant fljihhwdz.
+byuxelv_0001
+clxtuhma_0001
+2
+onp does not have enough fiefdom to grant c.
+rouqlm_1439
+1439
