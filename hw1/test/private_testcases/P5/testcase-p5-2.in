@@ -1,0 +1,4 @@
+read 1
+update 3 YYY
+read 0
+exit

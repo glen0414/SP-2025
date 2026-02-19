@@ -1,0 +1,4 @@
+update 0 XXX
+read 2
+update 4 ZZZ
+exit
